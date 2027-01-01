@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fiscal Data | U.S. Treasury Fiscal Data</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Official Gov Banner -->
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <div class="gov-flag-wrap">
+        <span class="gov-flag"></span>
+        <span>An official website of the U.S. government</span>
+      </div>
+      <button class="gov-how-link" data-toggle-gov>Here's how you know ▾</button>
+      <div class="gov-banner-details" id="govDetails">
+        <strong>Official websites use .gov</strong> — A .gov website belongs to an official government organization in the United States. This portal is a demonstration UI clone for educational purposes.
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <svg width="44" height="44" viewBox="0 0 48 48"><polygon points="24,2 44,12 24,22 4,12" fill="#005ea2"/><polygon points="4,12 24,22 24,46 4,34" fill="#1a6fb5"/><polygon points="44,12 24,22 24,46 44,34" fill="#0b3d91"/></svg>
+        <div class="brand-logo-text">
+          <stron3kg>FiscalData</stron3kg>
+          <span>.Treasury.gov</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="datasets.html">Datasets</a>
+        <a href="api-documentation.html">API Documentation</a>
+        <a href="americas-finance-guide.html">America's Finance Guide</a>
+        <a href="about-us.html">About Us</a>
+        <a href="investments.html">Investments</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-outline btn-sm" data-auth-link>Sign In</a>
+        <a href="signup.html" class="btn btn-gold btn-sm">Open Account</a>
+        <button class="mobile-menu-btn" data-open-drawer aria-label="Open Menu">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero-fiscal">
+    <div class="container">
+      <h1>DATASET SEARCH</h1>
+      <p>Today in Fiscal Data: See how our data helps answer key questions about the federal government's accounting, central payment systems, and public debt.</p>
+      <form class="search-bar" onsubmit="event.preventDefault(); window.location.href='datasets.html?q='+encodeURIComponent(document.getElementById('homeSearch').value)">
+        <input id="homeSearch" type="text" placeholder="Search datasets (e.g. Monthly Treasury Statement, Debt to the Penny)...">
+        <button type="submit" class="btn btn-primary">Search Datasets</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Featured Datasets -->
+  <section class="section-pad">
+    <div class="container">
+      <h2 class="section-heading">Featured Datasets</h2>
+      <p class="section-sub">Explore high-priority federal financial datasets updated daily and monthly.</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="badge">Monthly</span>
+          <h3 style="margin-top:10px">Monthly Treasury Statement</h3>
+          <p>Summarizes the flow of money into and out of federal agencies and total receipts and outlays.</p>
+          <a href="dataset-detail.html?id=mts" class="btn btn-primary btn-sm">View Dataset</a>
+        </article>
+        <article class="card">
+          <span class="badge badge-green">Daily</span>
+          <h3 style="margin-top:10px">Daily Treasury Statement</h3>
+          <p>Presents the cash and debt operations of the U.S. Treasury based on daily Federal Reserve reports.</p>
+          <a href="dataset-detail.html?id=dts" class="btn btn-primary btn-sm">View Dataset</a>
+        </article>
+        <article class="card">
+          <span class="badge badge-gold">Daily</span>
+          <h3 style="margin-top:10px">Debt to the Penny</h3>
+          <p>Tracks total public debt outstanding and intragovernmental holdings to the exact cent.</p>
+          <a href="dataset-detail.html?id=debt" class="btn btn-primary btn-sm">View Dataset</a>
+        </article>
+        <article class="card">
+          <span class="badge">Updates</span>
+          <h3 style="margin-top:10px">Treasury Auctions Data Updates</h3>
+          <p>Check out a quick overview of the enhancements and changes made to four Treasury Securities Auctions datasets.</p>
+          <a href="datasets.html" class="btn btn-primary btn-sm">View Dataset</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Designed with you in mind -->
+  <section class="section-pad-alt">
+    <div class="container">
+      <h2 class="section-heading">Designed with you in mind</h2>
+      <p class="section-sub">Built using U.S. Web Design System principles for speed, transparency, and clarity.</p>
+      <div class="grid-3">
+        <div class="card"><h3>Machine-Readable Data</h3><p>Download CSV, JSON, and XML formats directly for analysis.</p></div>
+        <div class="card"><h3>Historical & Current Data</h3><p>Access decades of federal financial history alongside today's releases.</p></div>
+        <div class="card"><h3>Comprehensive Metadata</h3><p>Every dataset includes rich field descriptions, units, and update schedules.</p></div>
+        <div class="card"><h3>Easily Accessible APIs</h3><p>Query endpoints with filters, sorting, and pagination without an API key.</p></div>
+        <div class="card"><h3>Adjustable Data Previews</h3><p>Customize rows per page, pivot views, and date ranges right in your browser.</p></div>
+        <div class="card"><h3>Detailed Data Dictionaries</h3><p>Understand every column with official definitions and data types.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About Fiscal Data</h4>
+          <p style="font-size:0.86rem">Official source for federal financial data, API documentation, and Treasury Notes Security portal integration.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="datasets.html">Datasets</a></li>
+            <li><a href="api-documentation.html">API Docs</a></li>
+            <li><a href="americas-finance-guide.html">Finance Guide</a></li>
+            <li><a href="investments.html">Investment Plans</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="about-us.html">Open Data Policy</a></li>
+            <li><a href="about-us.html">Privacy Policy</a></li>
+            <li><a href="dashboard.html">Account Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="signup.html">Create Account</a></li>
+            <li><a href="login.html">Sign In</a></li>
+            <li><a href="about-us.html">Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-disclaimer">
+        <span>This is a demonstration UI clone for educational purposes.</span>
+        <span>© 2026 FiscalData Clone</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
