@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Treasury Statement | Fiscal Data</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <div class="gov-flag-wrap"><span class="gov-flag"></span><span>An official website of the U.S. government</span></div>
+      <button class="gov-how-link" data-toggle-gov>Here's how you know ▾</button>
+      <div class="gov-banner-details" id="govDetails"><strong>Official websites use .gov</strong> — Demonstration educational clone.</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <svg width="44" height="44" viewBox="0 0 48 48"><polygon points="24,2 44,12 24,22 4,12" fill="#005ea2"/><polygon points="4,12 24,22 24,46 4,34" fill="#1a6fb5"/><polygon points="44,12 24,22 24,46 44,34" fill="#0b3d91"/></svg>
+        <div class="brand-logo-text"><strong>FiscalData</strong><span>.Treasury.gov</span></div>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="datasets.html" class="active">Datasets</a>
+        <a href="api-documentation.html">API Documentation</a>
+        <a href="americas-finance-guide.html">America's Finance Guide</a>
+        <a href="about-us.html">About Us</a>
+        <a href="investments.html">Investments</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-outline btn-sm" data-auth-link>Sign In</a>
+        <button class="mobile-menu-btn" data-open-drawer>☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section-pad">
+    <span class="badge">Monthly Release</span>
+    <h1 class="section-heading" style="margin-top:8px">Monthly Treasury Statement (MTS)</h1>
+    <p class="section-sub">
+      The Monthly Treasury Statement (MTS) dataset provides information on the flow of money into and out of the U.S. Department of the Treasury and summarizes the financial activities of federal entities. Last updated: <strong>September 2026</strong>.
+    </p>
+
+    <div class="table-controls">
+      <div>
+        <label style="font-size:0.84rem;font-weight:600">Rows per page: </label>
+        <select id="rowsPerPageSelect">
+          <option value="3">3</option>
+          <option value="5" selected>5</option>
+          <option value="8">8</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:0.84rem;font-weight:600">Pivot View: </label>
+        <select>
+          <option>Standard Table</option>
+          <option>Pivot by Classification</option>
+        </select>
+      </div>
+      <div>
+        <label style="font-size:0.84rem;font-weight:600">Date Range: </label>
+        <select id="dateRangeFilter">
+          <option value="">All Dates</option>
+          <option value="2026-08">Aug 2026</option>
+          <option value="2026-07">Jul 2026</option>
+        </select>
+      </div>
+      <div>
+        <input id="tableSearchFilter" placeholder="Filter classifications...">
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th data-sort="record_date">Record Date ↕</th>
+            <th data-sort="classification_desc">Classification ↕</th>
+            <th data-sort="current_month">Current Month ↕</th>
+            <th data-sort="fy_to_date">FY to Date ↕</th>
+            <th data-sort="prior_year">Prior Year ↕</th>
+          </tr>
+        </thead>
+        <tbody id="mtsTableBody"></tbody>
+      </table>
+    </div>
+
+    <div class="grid-2" style="margin-top:32px">
+      <div class="card">
+        <h3>Dataset Properties & Data Dictionary</h3>
+        <ul style="list-style:none;font-size:0.9rem;display:flex;flex-direction:column;gap:8px">
+          <li><strong>record_date</strong> (Date): Date of the financial record.</li>
+          <li><strong>classification_desc</strong> (String): Receipt or outlay classification category.</li>
+          <li><strong>current_month</strong> (Currency): Net amount for the current reporting month.</li>
+          <li><strong>fy_to_date</strong> (Currency): Cumulative fiscal year-to-date amount.</li>
+          <li><strong>prior_year</strong> (Currency): Comparable prior fiscal year figure.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>API Quick Guide</h3>
+        <p>Base URL: <code>https://api.fiscaldata.treasury.gov/services/api/fiscal_service/</code></p>
+        <div class="code-block">GET /v1/accounting/mts/mts_table_4?filter=record_date:gte:2026-07-01</div>
+      </div>
+    </div>
+
+    <details style="margin-top:24px;border:1px solid var(--border-color);padding:16px;border-radius:8px">
+      <summary style="font-weight:700;cursor:pointer">Notes & Known Limitations</summary>
+      <p style="margin-top:10px;color:#565c65;font-size:0.92rem">Figures are preliminary until audited annual statements are released. Values shown in millions of USD.</p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-disclaimer">
+      <span>This is a demonstration UI clone for educational purposes.</span>
+      <span><a href="datasets.html">Back to Datasets</a></span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
