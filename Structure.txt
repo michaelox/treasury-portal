@@ -1,0 +1,13 @@
+fiscaldata-clone/
+├── styles.css
+├── app.js
+├── index.html
+├── datasets.html
+├── dataset-detail.html
+├── api-documentation.html
+├── americas-finance-guide.html
+├── about-us.html
+├── signup.html
+├── login.html
+├── dashboard.html
+└── investments.html
