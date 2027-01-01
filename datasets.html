@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datasets | Fiscal Data</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="gov-banner">
+    <div class="container gov-banner-inner">
+      <div class="gov-flag-wrap"><span class="gov-flag"></span><span>An official website of the U.S. government</span></div>
+      <button class="gov-how-link" data-toggle-gov>Here's how you know ▾</button>
+      <div class="gov-banner-details" id="govDetails"><strong>Official websites use .gov</strong> — Demonstration educational clone.</div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">
+        <svg width="44" height="44" viewBox="0 0 48 48"><polygon points="24,2 44,12 24,22 4,12" fill="#005ea2"/><polygon points="4,12 24,22 24,46 4,34" fill="#1a6fb5"/><polygon points="44,12 24,22 24,46 44,34" fill="#0b3d91"/></svg>
+        <div class="brand-logo-text"><strong>FiscalData</strong><span>.Treasury.gov</span></div>
+      </a>
+      <nav class="desktop-nav">
+        <a href="index.html">Home</a>
+        <a href="datasets.html" class="active">Datasets</a>
+        <a href="api-documentation.html">API Documentation</a>
+        <a href="americas-finance-guide.html">America's Finance Guide</a>
+        <a href="about-us.html">About Us</a>
+        <a href="investments.html">Investments</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-outline btn-sm" data-auth-link>Sign In</a>
+        <button class="mobile-menu-btn" data-open-drawer>☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="catalog-layout">
+      <aside class="filter-box">
+        <h3>Filter by Topic</h3>
+        <div class="filter-list">
+          <button class="filter-btn active" data-topic="All">All Topics</button>
+          <button class="filter-btn" data-topic="Debt">Debt</button>
+          <button class="filter-btn" data-topic="Revenue">Revenue</button>
+          <button class="filter-btn" data-topic="Spending">Spending</button>
+          <button class="filter-btn" data-topic="Auctions">Auctions</button>
+          <button class="filter-btn" data-topic="SLGS">SLGS</button>
+          <button class="filter-btn" data-topic="Interest Expense">Interest Expense</button>
+        </div>
+      </aside>
+
+      <main>
+        <h1 class="section-heading">Dataset Catalog</h1>
+        <form id="datasetSearchForm" style="display:flex;gap:8px;margin-bottom:20px">
+          <input id="datasetSearchInput" class="form-control" placeholder="Search datasets...">
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+        <div id="datasetsList"></div>
+        <div id="paginationUI" style="display:flex;justify-content:space-between;align-items:center;margin-top:18px"></div>
+      </main>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-disclaimer">
+      <span>This is a demonstration UI clone for educational purposes.</span>
+      <span><a href="index.html">Home</a> | <a href="api-documentation.html">API Docs</a></span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
